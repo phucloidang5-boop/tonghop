@@ -1,0 +1,3861 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+
+<head>
+
+```
+<!-- Hiển thị tiếng Việt -->
+<meta charset="UTF-8">
+
+<!-- Responsive trên điện thoại -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Tên hiển thị trên tab trình duyệt -->
+<title>Tổng hợp kiến thức HTML CSS</title>
+
+
+<!-- PrismJS: Thư viện tô màu code -->
+<link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+
+
+<style>
+
+    /* =========================
+       RESET CƠ BẢN
+    ========================= */
+
+    * {
+        box-sizing: border-box;
+    }
+
+
+    /* =========================
+       BODY
+    ========================= */
+
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f4f6f8;
+        line-height: 1.6;
+    }
+
+
+    /* =========================
+       HEADER
+    ========================= */
+
+    header {
+        text-align: center;
+        padding: 40px 20px;
+        background-color: #1e293b;
+    }
+
+
+    header h1 {
+        color: white;
+        margin: 0;
+    }
+
+
+    header p {
+        color: #cbd5e1;
+    }
+
+
+    /* =========================
+       MAIN
+    ========================= */
+
+    main {
+        width: 95%;
+        max-width: 1400px;
+        margin: auto;
+        padding: 30px 0;
+    }
+
+
+    /* =========================
+       TIÊU ĐỀ BÀI
+    ========================= */
+
+    main > h2 {
+        margin-top: 50px;
+        padding: 15px;
+        border-left: 6px solid #2563eb;
+        background-color: white;
+    }
+
+
+    /* =========================
+       BẢNG
+    ========================= */
+
+    .table-container {
+        overflow-x: auto;
+    }
+
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background-color: white;
+        margin-bottom: 30px;
+    }
+
+
+    th {
+        background-color: #2563eb;
+        color: white;
+        padding: 15px;
+        text-align: left;
+    }
+
+
+    td {
+        border: 1px solid #d1d5db;
+        padding: 15px;
+        vertical-align: top;
+    }
+
+
+    /* =========================
+       CODE PRISMJS
+    ========================= */
+
+    pre {
+        margin: 0;
+        border-radius: 8px;
+        white-space: pre-wrap;
+        word-break: break-word;
+    }
+
+
+    /* =========================
+       KHUNG VÍ DỤ
+    ========================= */
+
+    .example {
+        padding: 15px;
+        border-left: 5px solid #22c55e;
+        background-color: #f0fdf4;
+        min-height: 70px;
+    }
+
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    footer {
+        text-align: center;
+        padding: 30px;
+        background-color: #1e293b;
+        color: white;
+        margin-top: 50px;
+    }
+
+
+    /* =========================
+       RESPONSIVE
+    ========================= */
+
+    @media (max-width: 768px) {
+
+        body {
+            font-size: 14px;
+        }
+
+        th,
+        td {
+            min-width: 280px;
+        }
+
+    }
+
+</style>
+```
+
+</head>
+
+<body>
+
+```
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+    <h1>📚 TỔNG HỢP KIẾN THỨC HTML & CSS</h1>
+
+    <p>
+        CODE | GIẢI THÍCH | VÍ DỤ HIỂN THỊ
+    </p>
+
+</header>
+
+
+
+<main>
+
+
+    <!-- =====================================
+         BÀI 1 - TỔNG QUAN WEB
+    ====================================== -->
+
+    <h2>1. TỔNG QUAN VỀ WEBSITE</h2>
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 VÍ DỤ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;!DOCTYPE html&gt;</code></pre>
+
+                    </td>
+
+                    <td>
+
+                        Khai báo đây là tài liệu HTML5.
+                        Luôn được đặt ở đầu file HTML.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            Trình duyệt hiểu đây là trang HTML5.
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         BÀI 5 - CẤU TRÚC HTML
+    ====================================== -->
+
+    <h2>2. CẤU TRÚC FILE HTML</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 VÍ DỤ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;html lang="vi"&gt;
+```
+
+</html></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        Thẻ gốc chứa toàn bộ website.
+                        lang="vi" cho biết trang sử dụng tiếng Việt.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            🌐 Website sử dụng tiếng Việt.
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;head&gt;
+```
+
+</head></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        Chứa thông tin cấu hình website.
+                        Nội dung trong head không hiển thị trực tiếp.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            Không hiển thị trực tiếp.
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;meta charset="UTF-8"&gt;</code></pre>
+
+                    </td>
+
+                    <td>
+
+                        Cho phép website hiển thị tiếng Việt
+                        và các ký tự Unicode.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            Xin chào Việt Nam 🇻🇳
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;meta name="viewport"
+```
+
+content="width=device-width, initial-scale=1.0"></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        Giúp website hiển thị tốt
+                        trên điện thoại và thiết bị nhỏ.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            📱 Website Responsive.
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;title&gt;
+```
+
+Website của tôi
+</title></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        Đặt tên hiển thị trên tab trình duyệt.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            Xem tên trên tab trình duyệt.
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;body&gt;
+
+Nội dung website
+```
+
+</body></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        Chứa toàn bộ nội dung
+                        hiển thị cho người dùng.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            Nội dung đang hiển thị.
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         HEADING
+    ====================================== -->
+
+    <h2>3. HEADING H1 - H6 VÀ THẺ P</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 VÍ DỤ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;h1&gt;Tiêu đề H1&lt;/h1&gt;</code></pre>
+
+                    </td>
+
+                    <td>Tiêu đề lớn nhất.</td>
+
+                    <td>
+                        <div class="example">
+                            <h1>Tiêu đề H1</h1>
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-html">&lt;h2&gt;Tiêu đề H2&lt;/h2&gt;</code></pre>
+                    </td>
+
+                    <td>Tiêu đề cấp 2.</td>
+
+                    <td>
+                        <div class="example">
+                            <h2>Tiêu đề H2</h2>
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-html">&lt;h3&gt;Tiêu đề H3&lt;/h3&gt;</code></pre>
+                    </td>
+
+                    <td>Tiêu đề cấp 3.</td>
+
+                    <td>
+                        <div class="example">
+                            <h3>Tiêu đề H3</h3>
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-html">&lt;h4&gt;Tiêu đề H4&lt;/h4&gt;</code></pre>
+                    </td>
+
+                    <td>Tiêu đề cấp 4.</td>
+
+                    <td>
+                        <div class="example">
+                            <h4>Tiêu đề H4</h4>
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-html">&lt;h5&gt;Tiêu đề H5&lt;/h5&gt;</code></pre>
+                    </td>
+
+                    <td>Tiêu đề cấp 5.</td>
+
+                    <td>
+                        <div class="example">
+                            <h5>Tiêu đề H5</h5>
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-html">&lt;h6&gt;Tiêu đề H6&lt;/h6&gt;</code></pre>
+                    </td>
+
+                    <td>Tiêu đề nhỏ nhất.</td>
+
+                    <td>
+                        <div class="example">
+                            <h6>Tiêu đề H6</h6>
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;p&gt;
+```
+
+Đây là đoạn văn
+</p></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        Tạo một đoạn văn bản.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            <p>Đây là đoạn văn.</p>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         BR HR
+    ====================================== -->
+
+    <h2>4. THẺ BR VÀ HR</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 VÍ DỤ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">Dòng 1&lt;br&gt;
+```
+
+Dòng 2</code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        br dùng để xuống dòng.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            Dòng 1<br>
+                            Dòng 2
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;hr&gt;</code></pre>
+
+                    </td>
+
+                    <td>
+
+                        Tạo đường kẻ ngang
+                        để phân chia nội dung.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            Nội dung trên
+
+                            <hr>
+
+                            Nội dung dưới
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         ĐỊNH DẠNG VĂN BẢN
+    ====================================== -->
+
+    <h2>5. ĐỊNH DẠNG VĂN BẢN</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 VÍ DỤ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-html">&lt;b&gt;Chữ đậm&lt;/b&gt;</code></pre>
+                    </td>
+
+                    <td>
+
+                        Làm chữ in đậm về mặt hiển thị.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            <b>Chữ đậm</b>
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-html">&lt;strong&gt;
+```
+
+Quan trọng
+</strong></code></pre> </td>
+
+```
+                    <td>
+
+                        Nhấn mạnh nội dung quan trọng
+                        và có ý nghĩa ngữ nghĩa.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            <strong>Quan trọng</strong>
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-html">&lt;i&gt;Chữ nghiêng&lt;/i&gt;</code></pre>
+                    </td>
+
+                    <td>
+
+                        Làm chữ nghiêng.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            <i>Chữ nghiêng</i>
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-html">&lt;em&gt;
+```
+
+Nhấn mạnh
+</em></code></pre> </td>
+
+```
+                    <td>
+
+                        Nhấn mạnh nội dung về mặt ngữ nghĩa.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            <em>Nhấn mạnh</em>
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-html">&lt;u&gt;Gạch chân&lt;/u&gt;</code></pre>
+                    </td>
+
+                    <td>
+
+                        Gạch chân văn bản.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            <u>Gạch chân</u>
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-html">H&lt;sub&gt;2&lt;/sub&gt;O</code></pre>
+                    </td>
+
+                    <td>
+
+                        Tạo chỉ số dưới.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            H<sub>2</sub>O
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-html">X&lt;sup&gt;2&lt;/sup&gt;</code></pre>
+                    </td>
+
+                    <td>
+
+                        Tạo chỉ số trên.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            X<sup>2</sup>
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-html">&lt;mark&gt;Nổi bật&lt;/mark&gt;</code></pre>
+                    </td>
+
+                    <td>
+
+                        Làm nổi bật văn bản.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            <mark>Nổi bật</mark>
+                        </div>
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         DANH SÁCH
+    ====================================== -->
+
+    <h2>6. DANH SÁCH UL - OL - LI</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 VÍ DỤ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;ul&gt;
+&lt;li&gt;HTML&lt;/li&gt;
+&lt;li&gt;CSS&lt;/li&gt;
+```
+
+</ul></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        Danh sách không có thứ tự.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            <ul>
+                                <li>HTML</li>
+                                <li>CSS</li>
+                            </ul>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;ol&gt;
+&lt;li&gt;HTML&lt;/li&gt;
+&lt;li&gt;CSS&lt;/li&gt;
+```
+
+</ol></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        Danh sách có thứ tự.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            <ol>
+                                <li>HTML</li>
+                                <li>CSS</li>
+                            </ol>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;ol reversed&gt;
+&lt;li&gt;HTML&lt;/li&gt;
+&lt;li&gt;CSS&lt;/li&gt;
+```
+
+</ol></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        Đảo ngược thứ tự đánh số.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            <ol reversed>
+                                <li>HTML</li>
+                                <li>CSS</li>
+                            </ol>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;ol type="A"&gt;
+&lt;li&gt;HTML&lt;/li&gt;
+&lt;li&gt;CSS&lt;/li&gt;
+```
+
+</ol></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        type thay đổi kiểu đánh số.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            <ol type="A">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                            </ol>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         LINK
+    ====================================== -->
+
+    <h2>7. THẺ A - LIÊN KẾT</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 VÍ DỤ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;a href="https://google.com"&gt;
+```
+
+Google
+</a></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        href chứa địa chỉ liên kết.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            <a href="https://google.com"
+                               target="_blank">
+
+                                Google
+
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;a href="#"&gt;
+```
+
+Về đầu trang
+</a></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        # thường được dùng để liên kết
+                        đến vị trí trên trang.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            <a href="#">
+
+                                Về đầu trang
+
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;a href="https://google.com"
+```
+
+target="_blank">
+Mở tab mới
+</a></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        target="_blank" mở liên kết
+                        trong tab mới.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            <a href="https://google.com"
+                               target="_blank">
+
+                                Mở Google tab mới
+
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;a href="tel:0123456789"&gt;
+```
+
+Gọi điện
+</a></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        Tạo liên kết gọi điện.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            <a href="tel:0123456789">
+
+                                📞 Gọi điện
+
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;a href="mailto:example@gmail.com"&gt;
+```
+
+Gửi Email
+</a></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        Mở ứng dụng gửi email.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            <a href="mailto:example@gmail.com">
+
+                                📧 Gửi Email
+
+                            </a>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;a href="mailto:example@gmail.com?
+```
+
+cc=[cc@gmail.com](mailto:cc@gmail.com)&
+bcc=[bcc@gmail.com](mailto:bcc@gmail.com)&
+subject=Xin chao&
+body=Noi dung email">
+
+Gửi Email
+
+</a></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        Có thể truyền trước cc, bcc,
+                        subject và body trong mailto.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            Ví dụ cấu trúc mailto.
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         IMAGE
+    ====================================== -->
+
+    <h2>8. THẺ IMG - HÌNH ẢNH</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 VÍ DỤ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;img
+```
+
+src="anh.jpg"
+alt="Hình ảnh"
+width="200"
+height="150"></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        src: đường dẫn ảnh.
+
+                        alt: nội dung thay thế khi ảnh lỗi,
+                        hỗ trợ screen reader và SEO.
+
+                        width: chiều rộng.
+
+                        height: chiều cao.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            Ảnh sẽ hiển thị khi
+                            đường dẫn src đúng.
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         PRE CODE ENTITIES
+    ====================================== -->
+
+    <h2>9. PRE - CODE - HTML ENTITIES</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 VÍ DỤ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;pre&gt;
+```
+
+Dòng 1
+
+```
+Dòng 2
+```
+
+</pre></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        pre giữ nguyên khoảng trắng
+                        và xuống dòng.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            <pre>Dòng 1
+
+Dòng 2</pre>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;code&gt;
+```
+
+print("Hello")
+</code></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        code dùng để hiển thị mã nguồn.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            <code>print("Hello")</code>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&amp;lt;
+```
+
+&gt;
+&amp;
+&copy;</code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        HTML Entities dùng để hiển thị
+                        các ký tự đặc biệt.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            &lt; &gt; &amp; ©
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         TABLE
+    ====================================== -->
+
+    <h2>10. TABLE - TR - TD - TH - THEAD - TBODY - TFOOT</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 VÍ DỤ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;table&gt;
+
+&lt;thead&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Tên&lt;/th&gt;
+        &lt;th&gt;Tuổi&lt;/th&gt;
+    &lt;/tr&gt;
+&lt;/thead&gt;
+
+&lt;tbody&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Lợi&lt;/td&gt;
+        &lt;td&gt;19&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/tbody&gt;
+
+&lt;tfoot&gt;
+    &lt;tr&gt;
+        &lt;td colspan="2"&gt;
+            Tổng kết
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/tfoot&gt;
+```
+
+</table></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        table: bảng.
+
+                        tr: hàng.
+
+                        th: ô tiêu đề.
+
+                        td: ô dữ liệu.
+
+                        thead: phần đầu.
+
+                        tbody: phần thân.
+
+                        tfoot: phần cuối.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            <table>
+
+                                <thead>
+
+                                    <tr>
+                                        <th>Tên</th>
+                                        <th>Tuổi</th>
+                                    </tr>
+
+                                </thead>
+
+
+                                <tbody>
+
+                                    <tr>
+                                        <td>Lợi</td>
+                                        <td>19</td>
+                                    </tr>
+
+                                </tbody>
+
+
+                                <tfoot>
+
+                                    <tr>
+                                        <td colspan="2">
+                                            Tổng kết
+                                        </td>
+                                    </tr>
+
+                                </tfoot>
+
+                            </table>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;td colspan="2"&gt;
+```
+
+Chiếm 2 cột
+</td></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        colspan cho phép ô
+                        chiếm nhiều cột.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            <table>
+
+                                <tr>
+                                    <td colspan="2">
+                                        Chiếm 2 cột
+                                    </td>
+                                </tr>
+
+                            </table>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;td rowspan="2"&gt;
+```
+
+Chiếm 2 hàng
+</td></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        rowspan cho phép ô
+                        chiếm nhiều hàng.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            <table>
+
+                                <tr>
+                                    <td rowspan="2">A</td>
+                                    <td>B</td>
+                                </tr>
+
+                                <tr>
+                                    <td>C</td>
+                                </tr>
+
+                            </table>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         CSS INLINE INTERNAL EXTERNAL
+    ====================================== -->
+
+    <h2>11. INLINE - INTERNAL - EXTERNAL CSS</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 VÍ DỤ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;p style="color: red;"&gt;
+```
+
+Xin chào
+</p></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        Inline CSS:
+                        viết CSS trực tiếp trong
+                        thuộc tính style của HTML.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            <p style="color: red;">
+
+                                Xin chào
+
+                            </p>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;style&gt;
+```
+
+p {
+color: blue;
+}
+
+</style></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        Internal CSS:
+                        viết trong thẻ style,
+                        thường đặt trong head.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            Ví dụ CSS nội bộ.
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;link
+```
+
+rel="stylesheet"
+href="style.css"></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        External CSS:
+                        liên kết đến file CSS bên ngoài.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            File HTML kết nối style.css.
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         CSS CƠ BẢN
+    ====================================== -->
+
+    <h2>12. CÁC THUỘC TÍNH CSS CƠ BẢN</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 VÍ DỤ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">color: red;</code></pre>
+                    </td>
+
+                    <td>Thay đổi màu chữ.</td>
+
+                    <td>
+                        <div class="example" style="color: red;">
+                            Chữ màu đỏ.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">font-size: 30px;</code></pre>
+                    </td>
+
+                    <td>Thay đổi kích thước chữ.</td>
+
+                    <td>
+                        <div class="example" style="font-size: 30px;">
+                            Chữ 30px.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">font-family: Arial;</code></pre>
+                    </td>
+
+                    <td>Thay đổi font chữ.</td>
+
+                    <td>
+                        <div class="example"
+                             style="font-family: Arial;">
+                            Font Arial.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">font-style: italic;</code></pre>
+                    </td>
+
+                    <td>Thay đổi kiểu chữ nghiêng.</td>
+
+                    <td>
+                        <div class="example"
+                             style="font-style: italic;">
+                            Chữ nghiêng.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">text-transform: uppercase;</code></pre>
+                    </td>
+
+                    <td>Chuyển chữ thành chữ hoa.</td>
+
+                    <td>
+                        <div class="example"
+                             style="text-transform: uppercase;">
+                            xin chào
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">text-align: center;</code></pre>
+                    </td>
+
+                    <td>Căn giữa nội dung.</td>
+
+                    <td>
+                        <div class="example"
+                             style="text-align: center;">
+                            Nội dung ở giữa.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">line-height: 2;</code></pre>
+                    </td>
+
+                    <td>Thay đổi khoảng cách giữa các dòng.</td>
+
+                    <td>
+                        <div class="example"
+                             style="line-height: 2;">
+                            Dòng 1<br>
+                            Dòng 2<br>
+                            Dòng 3
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">background-color: yellow;</code></pre>
+                    </td>
+
+                    <td>Thay đổi màu nền.</td>
+
+                    <td>
+                        <div class="example"
+                             style="background-color: yellow;">
+                            Nền màu vàng.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">background-image:
+```
+
+url("image.jpg");</code></pre> </td>
+
+```
+                    <td>Dùng hình ảnh làm nền.</td>
+
+                    <td>
+                        <div class="example">
+                            Nền có thể sử dụng ảnh.
+                        </div>
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         OPACITY DISPLAY VISIBILITY
+    ====================================== -->
+
+    <h2>13. OPACITY - DISPLAY - VISIBILITY</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 VÍ DỤ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">opacity: 0.3;</code></pre>
+                    </td>
+
+                    <td>
+
+                        Làm phần tử trong suốt.
+                        Giá trị từ 0 đến 1.
+
+                    </td>
+
+                    <td>
+                        <div class="example"
+                             style="opacity: 0.3;">
+                            Nội dung trong suốt.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">display: none;</code></pre>
+                    </td>
+
+                    <td>
+
+                        Ẩn phần tử hoàn toàn
+                        và không chiếm không gian.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            Phần tử display:none không xuất hiện.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">visibility: hidden;</code></pre>
+                    </td>
+
+                    <td>
+
+                        Ẩn phần tử nhưng
+                        vẫn giữ không gian.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            Không gian vẫn được giữ lại.
+                        </div>
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         SELECTOR
+    ====================================== -->
+
+    <h2>14. CSS SELECTOR - TAG - ID - CLASS</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 VÍ DỤ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">p {
+color: blue;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>Chọn tất cả thẻ p.</td>
+
+                    <td>
+                        <div class="example"
+                             style="color: blue;">
+                            Ví dụ Element Selector.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">#title {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        ID Selector.
+                        ID nên là duy nhất.
+
+                    </td>
+
+                    <td>
+                        <div class="example"
+                             style="color: red;">
+                            Ví dụ ID Selector.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">.demo {
+color: green;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Class Selector.
+                        Có thể sử dụng cho nhiều phần tử.
+
+                    </td>
+
+                    <td>
+                        <div class="example"
+                             style="color: green;">
+                            Ví dụ Class Selector.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">* {
+margin: 0;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Universal Selector.
+                        Chọn tất cả phần tử.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            Áp dụng cho toàn bộ phần tử.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">p,
+```
+
+h1,
+h2 {
+color: red;
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Dấu phẩy cho phép
+                        chọn nhiều selector.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            Nhiều selector cùng dùng CSS.
+                        </div>
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         SELECTOR KẾT HỢP
+    ====================================== -->
+
+    <h2>15. KẾT HỢP CÁC SELECTOR</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 VÍ DỤ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">p.intro {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn thẻ p có class intro.
+
+                    </td>
+
+                    <td>
+                        <div class="example"
+                             style="color: red;">
+                            &lt;p class="intro"&gt;
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">.name1.name2 {
+color: blue;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn phần tử đồng thời
+                        có cả hai class.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            class="name1 name2"
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">div p {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn tất cả p nằm bên trong div.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            div → p
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">div > p {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn p là con trực tiếp của div.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            div → p trực tiếp
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">div + p {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn p đầu tiên
+                        đứng ngay sau div.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            div + p
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">div ~ p {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn tất cả p đứng sau div
+                        cùng cấp.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            div ~ p
+                        </div>
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         ATTRIBUTE SELECTOR
+    ====================================== -->
+
+    <h2>16. ATTRIBUTE SELECTORS</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 VÍ DỤ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">a[href] {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn thẻ a có thuộc tính href.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            a có href
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">a[target="_blank"] {
+color: blue;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn a có target chính xác là _blank.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            target="_blank"
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">[title~="pic"] {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn thuộc tính có chứa
+                        một từ riêng biệt "pic".
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            title="abc pic xyz"
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">[title*="pic"] {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn thuộc tính có chứa
+                        chuỗi "pic" ở bất kỳ vị trí nào.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            abc pic xyz / picaaa
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">[title|="pic"] {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Giá trị chính xác "pic"
+                        hoặc bắt đầu bằng "pic-".
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            pic hoặc pic-abc
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">[title^="pic"] {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Giá trị bắt đầu bằng "pic".
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            pic-abc
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">[title$="pic"] {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Giá trị kết thúc bằng "pic".
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            abc-pic
+                        </div>
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         PSEUDO CLASS
+    ====================================== -->
+
+    <h2>17. PSEUDO-CLASSES</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 VÍ DỤ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">p:hover {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>Di chuột vào phần tử.</td>
+
+                    <td>
+                        <div class="example">
+                            Di chuột vào đây.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">a:active {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Khi nhấn giữ chuột
+                        trên liên kết.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            <a href="#">Nhấn giữ tôi</a>
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">a:link {
+color: blue;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Liên kết chưa được truy cập.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            <a href="#link">Link</a>
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">a:visited {
+color: purple;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Liên kết đã được truy cập.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            Link sau khi truy cập.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">div:empty {
+background: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn div không có nội dung.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            &lt;div&gt;&lt;/div&gt;
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">#home:target {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn phần tử có id tương ứng
+                        với hash trên URL.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            URL: #home
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">p:first-child {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn phần tử p là con đầu tiên.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            Con đầu tiên.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">p:last-child {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn p là con cuối cùng.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            Con cuối cùng.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">p:nth-child(2) {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn phần tử thứ 2.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            Phần tử thứ 2.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">p:nth-child(odd) {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn các vị trí lẻ.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            1, 3, 5, 7...
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">p:nth-child(even) {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn các vị trí chẵn.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            2, 4, 6, 8...
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">p:nth-child(2n+1) {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn theo công thức.
+                        2n+1 tương ứng vị trí lẻ.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            1, 3, 5, 7...
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">p:nth-last-child(2) {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn phần tử thứ 2
+                        tính từ cuối.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            Thứ 2 từ dưới lên.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">p:only-child {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn p là phần tử con duy nhất.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            Chỉ có một phần tử.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">p:first-of-type {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn p đầu tiên
+                        trong các p cùng cha.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            P đầu tiên.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">p:last-of-type {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn p cuối cùng
+                        trong các p cùng cha.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            P cuối cùng.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">p:nth-of-type(2) {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn p thứ 2
+                        trong các p cùng loại.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            P thứ 2.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">p:nth-last-of-type(2) {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn p thứ 2
+                        tính từ cuối.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            P thứ 2 từ cuối.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">p:only-of-type {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn p duy nhất
+                        trong nhóm cùng loại.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            P duy nhất.
+                        </div>
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-css">.top:not(p) {
+color: red;
+```
+
+}</code></pre> </td>
+
+```
+                    <td>
+
+                        Chọn phần tử class top
+                        nhưng không phải thẻ p.
+
+                    </td>
+
+                    <td>
+                        <div class="example">
+                            Loại trừ phần tử p.
+                        </div>
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         ĐỘ ƯU TIÊN CSS
+    ====================================== -->
+
+    <h2>18. ĐỘ ƯU TIÊN CSS</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE / THỨ TỰ</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 GHI NHỚ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+                    <td>
+                        <pre><code class="language-css">!important</code></pre>
+                    </td>
+
+                    <td>Mức ưu tiên rất cao.</td>
+
+                    <td>1. Cao nhất trong danh sách này.</td>
+                </tr>
+
+
+                <tr>
+                    <td>
+                        <pre><code class="language-html">style="color: red;"</code></pre>
+                    </td>
+
+                    <td>Inline CSS.</td>
+
+                    <td>2. Rất mạnh.</td>
+                </tr>
+
+
+                <tr>
+                    <td>
+                        <pre><code class="language-css">#id</code></pre>
+                    </td>
+
+                    <td>ID Selector.</td>
+
+                    <td>3. ID.</td>
+                </tr>
+
+
+                <tr>
+                    <td>
+                        <pre><code class="language-css">.class
+```
+
+:hover</code></pre> </td>
+
+```
+                    <td>Class và Pseudo-class.</td>
+
+                    <td>4. Class.</td>
+                </tr>
+
+
+                <tr>
+                    <td>
+                        <pre><code class="language-css">p
+```
+
+div
+h1</code></pre> </td>
+
+```
+                    <td>Element Selector.</td>
+
+                    <td>5. Thẻ.</td>
+                </tr>
+
+
+                <tr>
+                    <td>
+                        <pre><code class="language-css">*</code></pre>
+                    </td>
+
+                    <td>Universal Selector.</td>
+
+                    <td>6. Yếu nhất.</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         PRISMJS
+    ====================================== -->
+
+    <h2>19. PRISMJS - TÔ MÀU CODE</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 CODE</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 KẾT QUẢ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;link
+```
+
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css"></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        Thêm giao diện màu cho PrismJS.
+                        Đặt trong head.
+
+                    </td>
+
+                    <td>
+
+                        Code có nền tối.
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;pre&gt;
+```
+
+<code class="language-html">
+
+&lt;h1&gt;Hello&lt;/h1&gt;
+
+</code>
+</pre></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        pre + code dùng để hiển thị code.
+
+                        class="language-html"
+                        cho PrismJS biết đây là HTML.
+
+                    </td>
+
+                    <td>
+
+                        <div class="example">
+
+                            Code được PrismJS tô màu.
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+
+                        <pre><code class="language-html">&lt;script
+```
+
+src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js">
+</script></code></pre>
+
+```
+                    </td>
+
+                    <td>
+
+                        Thư viện PrismJS chính.
+                        Đặt trước thẻ đóng body.
+
+                    </td>
+
+                    <td>
+
+                        PrismJS hoạt động.
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+    <!-- =====================================
+         GIT
+    ====================================== -->
+
+    <h2>20. GIT VÀ GITHUB</h2>
+
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>💻 COMMAND</th>
+                    <th>📖 GIẢI THÍCH</th>
+                    <th>👀 KẾT QUẢ</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-bash">git init</code></pre>
+                    </td>
+
+                    <td>Khởi tạo Git Repository.</td>
+
+                    <td>Tạo Git trong thư mục.</td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-bash">git add .</code></pre>
+                    </td>
+
+                    <td>Thêm tất cả file vào staging.</td>
+
+                    <td>Sẵn sàng commit.</td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-bash">git commit -m "first commit"</code></pre>
+                    </td>
+
+                    <td>Lưu một phiên bản code.</td>
+
+                    <td>Tạo commit.</td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-bash">git branch -M main</code></pre>
+                    </td>
+
+                    <td>Đổi tên nhánh thành main.</td>
+
+                    <td>Branch main.</td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-bash">git remote add origin
+```
+
+https://github.com/USERNAME/REPOSITORY.git</code></pre> </td>
+
+```
+                    <td>Kết nối project local với GitHub.</td>
+
+                    <td>Có remote origin.</td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-bash">git push -u origin main</code></pre>
+                    </td>
+
+                    <td>Đẩy code lên GitHub.</td>
+
+                    <td>Code xuất hiện trên GitHub.</td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-bash">git branch</code></pre>
+                    </td>
+
+                    <td>Xem các nhánh local.</td>
+
+                    <td>Hiển thị branch.</td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-bash">git branch -a</code></pre>
+                    </td>
+
+                    <td>Xem cả nhánh local và remote.</td>
+
+                    <td>Danh sách tất cả branch.</td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-bash">git checkout main</code></pre>
+                    </td>
+
+                    <td>Chuyển sang nhánh main.</td>
+
+                    <td>Đổi branch hiện tại.</td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-bash">git checkout -b ten-nhanh</code></pre>
+                    </td>
+
+                    <td>Tạo branch mới và chuyển sang branch đó.</td>
+
+                    <td>Branch mới được tạo.</td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-bash">git branch -d ten-nhanh</code></pre>
+                    </td>
+
+                    <td>Xóa branch đã merge.</td>
+
+                    <td>Branch bị xóa.</td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-bash">git branch -D ten-nhanh</code></pre>
+                    </td>
+
+                    <td>Xóa branch cưỡng chế.</td>
+
+                    <td>Branch bị xóa.</td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-bash">git log</code></pre>
+                    </td>
+
+                    <td>Xem lịch sử commit chi tiết.</td>
+
+                    <td>Hiển thị commit.</td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-bash">git log --oneline</code></pre>
+                    </td>
+
+                    <td>Xem lịch sử commit dạng rút gọn.</td>
+
+                    <td>ID + Commit message.</td>
+
+                </tr>
+
+
+                <tr>
+
+                    <td>
+                        <pre><code class="language-bash">git push -u origin ten-nhanh</code></pre>
+                    </td>
+
+                    <td>Đẩy một branch lên GitHub.</td>
+
+                    <td>Branch xuất hiện trên remote.</td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+</main>
+
+
+
+<!-- =========================
+        FOOTER
+========================= -->
+
+<footer>
+
+    <p>
+        © 2026 - TỔNG HỢP KIẾN THỨC HTML & CSS
+    </p>
+
+</footer>
+
+
+
+<!-- =========================
+        PRISMJS CORE
+========================= -->
+
+<script
+    src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js">
+</script>
+
+
+<!-- HTML / MARKUP -->
+
+<script
+    src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markup.min.js">
+</script>
+
+
+<!-- CSS -->
+
+<script
+    src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-css.min.js">
+</script>
+
+
+<!-- BASH / GIT -->
+
+<script
+    src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-bash.min.js">
+</script>
+```
+
+</body>
+
+</html>

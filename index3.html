@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+
+<!-- Khai báo tài liệu sử dụng chuẩn HTML5 -->
+
+<html lang="vi">
+<!-- Thẻ gốc bao bọc toàn bộ nội dung website -->
+<!-- lang="vi" cho biết website sử dụng tiếng Việt -->
+
+<head>
+    <!-- Chứa các thông tin cấu hình, không hiển thị trực tiếp trên trang -->
+
+```
+<meta charset="UTF-8">
+<!-- Giúp website hiển thị tiếng Việt và ký tự đặc biệt -->
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Giúp website hiển thị tốt trên điện thoại -->
+
+<meta name="description" content="Website tổng hợp kiến thức HTML CSS">
+<!-- Mô tả ngắn nội dung website -->
+
+<title>Tổng hợp kiến thức HTML CSS</title>
+<!-- Tên hiển thị trên tab trình duyệt -->
+
+<link rel="stylesheet" href="style.css">
+<!-- Kết nối file CSS bên ngoài -->
+
+<!-- PrismJS: thư viện giúp code có màu -->
+<link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css"
+>
+
+<!-- Ví dụ CSS Internal -->
+<style>
+    .internal-demo {
+        border: 2px solid green;
+        padding: 10px;
+    }
+</style>
+<!-- CSS Internal: CSS được viết trực tiếp trong thẻ head -->
+```
+
+</head>
+
+<body>
+
+```
+<!-- ================================================= -->
+<!-- HEADER -->
+<!-- ================================================= -->
+
+<header>
+    <!-- header chứa phần đầu của website -->
+
+    <h1 id="main-title">
+        TỔNG HỢP KIẾN THỨC HTML VÀ CSS
+    </h1>
+    <!-- h1 là tiêu đề lớn nhất -->
+    <!-- id="main-title" dùng để chọn riêng phần tử này bằng CSS -->
+
+    <p>
+        Website tổng hợp các thẻ và kiến thức
+        <strong>HTML</strong> và <em>CSS</em> cơ bản.
+    </p>
+    <!-- strong: nhấn mạnh nội dung quan trọng -->
+    <!-- em: nhấn mạnh nội dung, thường hiển thị nghiêng -->
+
+</header>
+
+
+<!-- ================================================= -->
+<!-- NAV -->
+<!-- ================================================= -->
+
+<nav>
+    <!-- nav dùng để chứa menu điều hướng -->
+
+    <a href="#text">Văn bản</a>
+    <a href="#list">Danh sách</a>
+    <a href="#image">Hình ảnh</a>
+    <a href="#table">Bảng</a>
+    <a href="#form">Form</a>
+    <a href="#media">Media</a>
+    <a href="#code">Code</a>
+
+</nav>
+
+
+<!-- ================================================= -->
+<!-- MAIN -->
+<!-- ================================================= -->
+
+<main>
+    <!-- main chứa nội dung chính của website -->
+
+
+    <!-- ============================================= -->
+    <!-- SECTION VĂN BẢN -->
+    <!-- ============================================= -->
+
+    <section id="text">
+        <!-- section chia website thành từng khu vực -->
+
+        <h2 class="title">
+            1. Các thẻ văn bản
+        </h2>
+
+
+        <h3>Heading</h3>
+
+        <h1>Heading H1</h1>
+        <h2>Heading H2</h2>
+        <h3>Heading H3</h3>
+        <h4>Heading H4</h4>
+        <h5>Heading H5</h5>
+        <h6>Heading H6</h6>
+
+        <!-- h1 đến h6 dùng để tạo tiêu đề -->
+
+
+        <hr>
+        <!-- hr tạo đường kẻ ngang -->
+
+
+        <h3>Paragraph</h3>
+
+        <p>
+            Đây là một đoạn văn sử dụng thẻ p.
+        </p>
+
+        <!-- p dùng để tạo đoạn văn -->
+
+
+        <h3>Xuống dòng</h3>
+
+        <p>
+            Dòng thứ nhất<br>
+            Dòng thứ hai
+        </p>
+
+        <!-- br dùng để xuống dòng -->
+
+
+        <h3>Định dạng chữ</h3>
+
+        <p>
+            <b>Chữ in đậm bằng b</b>
+        </p>
+
+        <p>
+            <strong>Nội dung quan trọng bằng strong</strong>
+        </p>
+
+        <p>
+            <i>Chữ in nghiêng bằng i</i>
+        </p>
+
+        <p>
+            <em>Nội dung nhấn mạnh bằng em</em>
+        </p>
+
+        <p>
+            <u>Chữ gạch chân bằng u</u>
+        </p>
+
+        <p>
+            <del>Nội dung đã bị xóa</del>
+        </p>
+
+        <p>
+            <s>Nội dung không còn đúng</s>
+        </p>
+
+        <p>
+            <small>Đây là chữ nhỏ</small>
+        </p>
+
+        <p>
+            <mark>Đây là nội dung được đánh dấu</mark>
+        </p>
+
+
+        <h3>Chỉ số trên và dưới</h3>
+
+        <p>
+            H<sub>2</sub>O
+        </p>
+
+        <p>
+            X<sup>2</sup>
+        </p>
+
+        <!-- sub: chỉ số dưới -->
+        <!-- sup: chỉ số trên -->
+
+
+    </section>
+
+
+    <!-- ============================================= -->
+    <!-- DIV VÀ SPAN -->
+    <!-- ============================================= -->
+
+    <section>
+
+        <h2 class="title">
+            2. DIV và SPAN
+        </h2>
+
+
+        <div class="box">
+            <!-- div dùng để gom nhóm nhiều phần tử -->
+
+            <p>
+                Tôi đang học
+                <span class="highlight">HTML</span>.
+            </p>
+
+        </div>
+
+        <!-- span dùng để định dạng một phần nhỏ của văn bản -->
+
+    </section>
+
+
+    <!-- ============================================= -->
+    <!-- DANH SÁCH -->
+    <!-- ============================================= -->
+
+    <section id="list">
+
+        <h2 class="title">
+            3. Danh sách
+        </h2>
+
+
+        <h3>Danh sách không thứ tự</h3>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+
+        <!-- ul: danh sách không thứ tự -->
+        <!-- li: một phần tử trong danh sách -->
+
+
+        <h3>Danh sách có thứ tự</h3>
+
+        <ol>
+            <li>Học HTML</li>
+            <li>Học CSS</li>
+            <li>Học JavaScript</li>
+        </ol>
+
+
+        <h3>Danh sách đảo ngược</h3>
+
+        <ol reversed>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ol>
+
+
+        <h3>Danh sách bằng chữ cái</h3>
+
+        <ol type="A">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ol>
+
+    </section>
+
+
+    <!-- ============================================= -->
+    <!-- LINK -->
+    <!-- ============================================= -->
+
+    <section>
+
+        <h2 class="title">
+            4. Liên kết
+        </h2>
+
+
+        <a
+            href="https://www.google.com"
+            target="_blank"
+        >
+            Mở Google
+        </a>
+
+        <br><br>
+
+
+        <a href="#">
+            Quay về đầu trang
+        </a>
+
+        <br><br>
+
+
+        <a href="tel:0123456789">
+            Gọi điện
+        </a>
+
+        <br><br>
+
+
+        <a href="mailto:example@gmail.com">
+            Gửi Email
+        </a>
+
+        <br><br>
+
+
+        <a
+            href="mailto:example@gmail.com?subject=Hello&body=Xin chao"
+        >
+            Gửi Email có tiêu đề và nội dung
+        </a>
+
+
+        <!-- href: địa chỉ liên kết -->
+        <!-- target="_blank": mở tab mới -->
+        <!-- tel: tạo liên kết gọi điện -->
+        <!-- mailto: tạo liên kết gửi email -->
+
+    </section>
+
+
+    <!-- ============================================= -->
+    <!-- HÌNH ẢNH -->
+    <!-- ============================================= -->
+
+    <section id="image">
+
+        <h2 class="title">
+            5. Hình ảnh
+        </h2>
+
+
+        <img
+            src="./img/loiphuc.jpg"
+            alt="Ảnh đại diện"
+            width="300"
+        >
+
+        <!-- img: hiển thị hình ảnh -->
+        <!-- src: đường dẫn ảnh -->
+        <!-- alt: mô tả ảnh khi ảnh lỗi hoặc hỗ trợ screen reader -->
+        <!-- width: chiều rộng -->
+
+    </section>
+
+
+    <!-- ============================================= -->
+    <!-- BẢNG -->
+    <!-- ============================================= -->
+
+    <section id="table">
+
+        <h2 class="title">
+            6. Bảng
+        </h2>
+
+
+        <table>
+
+            <caption>
+                Tiến độ học lập trình
+            </caption>
+
+
+            <thead>
+
+                <tr>
+                    <th>Môn học</th>
+                    <th>Trạng thái</th>
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+                <tr>
+                    <td>HTML</td>
+                    <td>Đang học</td>
+                </tr>
+
+                <tr>
+                    <td>CSS</td>
+                    <td>Đang học</td>
+                </tr>
+
+            </tbody>
+
+
+            <tfoot>
+
+                <tr>
+                    <td colspan="2">
+                        Tổng kết: Đang tiếp tục học
+                    </td>
+                </tr>
+
+            </tfoot>
+
+        </table>
+
+
+        <!-- table: tạo bảng -->
+        <!-- caption: tiêu đề bảng -->
+        <!-- thead: phần đầu bảng -->
+        <!-- tbody: phần thân bảng -->
+        <!-- tfoot: phần cuối bảng -->
+        <!-- tr: một hàng -->
+        <!-- th: ô tiêu đề -->
+        <!-- td: ô dữ liệu -->
+        <!-- colspan: gộp nhiều cột -->
+
+    </section>
+
+
+    <!-- ============================================= -->
+    <!-- FORM -->
+    <!-- ============================================= -->
+
+    <section id="form">
+
+        <h2 class="title">
+            7. Form và Input
+        </h2>
+
+
+        <form>
+
+            <fieldset>
+
+                <legend>
+                    Thông tin cá nhân
+                </legend>
+
+
+                <label>
+                    Họ tên:
+                </label>
+
+                <input
+                    type="text"
+                    placeholder="Nhập họ tên"
+                >
+
+                <br><br>
+
+
+                <label>
+                    Email:
+                </label>
+
+                <input
+                    type="email"
+                    placeholder="Nhập email"
+                >
+
+                <br><br>
+
+
+                <label>
+                    Mật khẩu:
+                </label>
+
+                <input
+                    type="password"
+                    placeholder="Nhập mật khẩu"
+                >
+
+                <br><br>
+
+
+                <label>
+                    Tuổi:
+                </label>
+
+                <input type="number">
+
+                <br><br>
+
+
+                <label>
+                    Ngày sinh:
+                </label>
+
+                <input type="date">
+
+                <br><br>
+
+
+                <label>
+                    Chọn file:
+                </label>
+
+                <input type="file">
+
+                <br><br>
+
+
+                <label>
+                    Giới tính:
+                </label>
+
+                <input type="radio" name="gender">
+                Nam
+
+                <input type="radio" name="gender">
+                Nữ
+
+                <br><br>
+
+
+                <label>
+                    Sở thích:
+                </label>
+
+                <input type="checkbox">
+                Lập trình
+
+                <input type="checkbox">
+                Thể thao
+
+                <br><br>
+
+
+                <label>
+                    Khóa học:
+                </label>
+
+                <select>
+
+                    <option>HTML</option>
+                    <option>CSS</option>
+                    <option>JavaScript</option>
+
+                </select>
+
+                <br><br>
+
+
+                <label>
+                    Giới thiệu:
+                </label>
+
+                <br>
+
+                <textarea
+                    rows="5"
+                    cols="40"
+                    placeholder="Nhập nội dung"
+                ></textarea>
+
+                <br><br>
+
+
+                <button type="submit">
+                    Gửi thông tin
+                </button>
+
+
+            </fieldset>
+
+        </form>
+
+
+        <!-- form: tạo biểu mẫu -->
+        <!-- label: nhãn cho input -->
+        <!-- input: nhập dữ liệu -->
+        <!-- textarea: nhập văn bản dài -->
+        <!-- select: danh sách lựa chọn -->
+        <!-- option: từng lựa chọn -->
+        <!-- button: nút bấm -->
+        <!-- fieldset: gom nhóm form -->
+        <!-- legend: tiêu đề nhóm -->
+
+    </section>
+
+
+    <!-- ============================================= -->
+    <!-- MULTIMEDIA -->
+    <!-- ============================================= -->
+
+    <section id="media">
+
+        <h2 class="title">
+            8. Audio và Video
+        </h2>
+
+
+        <h3>Audio</h3>
+
+        <audio controls>
+
+            <source src="audio.mp3">
+
+        </audio>
+
+        <!-- audio dùng để phát âm thanh -->
+        <!-- controls hiển thị nút play, pause -->
+
+
+        <h3>Video</h3>
+
+        <video controls width="400">
+
+            <source src="video.mp4">
+
+        </video>
+
+        <!-- video dùng để phát video -->
+
+
+    </section>
+
+
+    <!-- ============================================= -->
+    <!-- IFRAME -->
+    <!-- ============================================= -->
+
+    <section>
+
+        <h2 class="title">
+            9. Iframe
+        </h2>
+
+
+        <iframe
+            src="https://example.com"
+            width="500"
+            height="250"
+            title="Website Example"
+        >
+        </iframe>
+
+        <!-- iframe dùng để nhúng website hoặc nội dung khác -->
+
+    </section>
+
+
+    <!-- ============================================= -->
+    <!-- DETAILS -->
+    <!-- ============================================= -->
+
+    <section>
+
+        <h2 class="title">
+            10. Details và Summary
+        </h2>
+
+
+        <details>
+
+            <summary>
+                Click để xem nội dung
+            </summary>
+
+            <p>
+                Nội dung này được ẩn và hiện khi click.
+            </p>
+
+        </details>
+
+        <!-- details: tạo vùng đóng/mở -->
+        <!-- summary: tiêu đề để click -->
+
+    </section>
+
+
+    <!-- ============================================= -->
+    <!-- DIALOG -->
+    <!-- ============================================= -->
+
+    <section>
+
+        <h2 class="title">
+            11. Dialog
+        </h2>
+
+
+        <dialog open>
+
+            Đây là hộp thoại Dialog.
+
+        </dialog>
+
+    </section>
+
+
+    <!-- ============================================= -->
+    <!-- PRE VÀ CODE -->
+    <!-- ============================================= -->
+
+    <section id="code">
+
+        <h2 class="title">
+            12. PRE và CODE
+        </h2>
+
+
+        <pre>
+```
+
+Dòng thứ nhất
+
+```
+Dòng thứ hai có khoảng trắng
+        </pre>
+
+
+        <pre>
+            <code class="language-markup">
+```
+
+<h1>Xin chào</h1>
+<p>Tôi đang học HTML</p> </code> </pre>
+
+```
+        <!-- pre giữ nguyên khoảng trắng và xuống dòng -->
+        <!-- code hiển thị mã nguồn -->
+        <!-- &lt; hiển thị dấu < -->
+        <!-- &gt; hiển thị dấu > -->
+
+    </section>
+
+
+    <!-- ============================================= -->
+    <!-- HTML ENTITIES -->
+    <!-- ============================================= -->
+
+    <section>
+
+        <h2 class="title">
+            13. HTML Entities
+        </h2>
+
+
+        <p>&lt; hiển thị dấu nhỏ hơn</p>
+
+        <p>&gt; hiển thị dấu lớn hơn</p>
+
+        <p>&amp; hiển thị dấu &</p>
+
+        <p>&quot; hiển thị dấu ngoặc kép</p>
+
+    </section>
+
+
+    <!-- ============================================= -->
+    <!-- ARTICLE -->
+    <!-- ============================================= -->
+
+    <article>
+
+        <h2 class="title">
+            14. Article
+        </h2>
+
+        <p>
+            Đây là một article độc lập.
+        </p>
+
+    </article>
+
+
+    <!-- ============================================= -->
+    <!-- ASIDE -->
+    <!-- ============================================= -->
+
+    <aside>
+
+        <h3>
+            Nội dung phụ
+        </h3>
+
+        <p>
+            Đây là aside dùng để chứa nội dung phụ.
+        </p>
+
+    </aside>
+
+
+    <!-- ============================================= -->
+    <!-- CSS INLINE -->
+    <!-- ============================================= -->
+
+    <section>
+
+        <h2 class="title">
+            15. CSS Inline
+        </h2>
+
+
+        <p
+            style="
+                color: red;
+                font-weight: bold;
+            "
+        >
+            Đây là CSS Inline.
+        </p>
+
+
+        <!-- style được viết trực tiếp trong thẻ HTML -->
+
+    </section>
+
+
+    <!-- ============================================= -->
+    <!-- CSS INTERNAL -->
+    <!-- ============================================= -->
+
+    <section>
+
+        <h2 class="title">
+            16. CSS Internal
+        </h2>
+
+
+        <p class="internal-demo">
+
+            Phần này được CSS bằng thẻ style trong head.
+
+        </p>
+
+    </section>
+
+
+    <!-- ============================================= -->
+    <!-- ATTRIBUTE SELECTOR -->
+    <!-- ============================================= -->
+
+    <section>
+
+        <h2 class="title">
+            17. Attribute Selector
+        </h2>
+
+
+        <a
+            href="https://google.com"
+            target="_blank"
+            title="hello world"
+        >
+            Link Attribute
+        </a>
+
+
+        <p title="hello-html">
+            Title bắt đầu bằng hello
+        </p>
+
+
+        <p title="html-hello">
+            Title kết thúc bằng hello
+        </p>
+
+
+    </section>
+
+
+    <!-- ============================================= -->
+    <!-- PSEUDO CLASS -->
+    <!-- ============================================= -->
+
+    <section>
+
+        <h2 class="title">
+            18. Pseudo Class
+        </h2>
+
+
+        <div class="pseudo-demo">
+
+            <p>Paragraph thứ 1</p>
+
+            <p>Paragraph thứ 2</p>
+
+            <p>Paragraph thứ 3</p>
+
+            <p>Paragraph thứ 4</p>
+
+        </div>
+
+
+        <div class="empty-box"></div>
+
+    </section>
+
+
+    <!-- ============================================= -->
+    <!-- OPACITY DISPLAY VISIBILITY -->
+    <!-- ============================================= -->
+
+    <section>
+
+        <h2 class="title">
+            19. Opacity Display Visibility
+        </h2>
+
+
+        <div class="opacity-demo">
+            Opacity Demo
+        </div>
+
+
+        <div class="visibility-demo">
+            Visibility Demo
+        </div>
+
+
+        <div class="display-demo">
+            Display Demo
+        </div>
+
+
+    </section>
+
+
+</main>
+
+
+<!-- ================================================= -->
+<!-- FOOTER -->
+<!-- ================================================= -->
+
+<footer>
+
+    <p>
+        © 2026 - Website học HTML CSS
+    </p>
+
+</footer>
+
+
+<!-- PrismJS -->
+<!-- Đặt trước thẻ đóng body -->
+
+<script
+    src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js">
+</script>
+
+<script
+    src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markup.min.js">
+</script>
+```
+
+</body>
+
+</html>
