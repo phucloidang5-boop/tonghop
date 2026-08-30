@@ -1,0 +1,52 @@
+*{
+    font-family: Arial;
+}
+body{
+    background-attachment: #021891;
+    text-align: center;
+}
+p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+.title {
+    color: green;
+    text-transform: uppercase;
+}
+#main-title {
+    color: red;
+}
+a {
+    color: blue;
+}
+a:hover {
+    color: red;
+}
+a:active {
+    color: green;
+}
+table {
+    width: 100%;
+}
+th {
+    background-color: black;
+    color: white;
+}
+td {
+    text-align: center;
+}
+ul li {
+    font-size: 18px;
+}
+ul > li {
+    color: blue;
+}
+li:first-child {
+    color: red;
+}
+li:last-child {
+    color: green;
+}
+li:nth-child(odd) {
+    background-color: #ddd;
+}
